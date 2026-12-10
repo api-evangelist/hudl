@@ -72,9 +72,25 @@ Hudl is a Lincoln, Nebraska sports performance and analytics technology company 
 
 Everything profiled for Hudl is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/hudl/](https://apis.io/providers/hudl/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Hudl API](https://apis.io/apis/hudl/hudl-api/) — Hudl provides developer APIs via Wyscout and Statsbomb data services; core Hudl video APIs are not publicly documented.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Hudl Context](https://apis.io/jsonld/hudl/hudl-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Hudl API Rules](https://apis.io/rules/hudl/hudl-rules/)
 
 #### Security (2)
 
@@ -88,24 +104,29 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.hudl.com)
+- [Documentation](https://apidocs.wyscout.com/)
 - [Support](https://support.hudl.com)
-- [Changelog](https://www.hudl.com/releases/all)
+- [Changelog](https://www.hudl.com/releases)
 - [Blog](https://www.hudl.com/blog)
+- [Security](https://www.hudl.com/security)
+- [Compliance](https://www.hudl.com/security)
+- [Terms of service](https://www.hudl.com/terms)
+- [Privacy policy](https://www.hudl.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 7.9** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 7.5** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 7.1 |
-| Access clarity | 7.9 |
+| Access clarity | 10.6 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 14.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -113,7 +134,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | — |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
@@ -124,12 +145,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 4.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/hudl/](https://apis.io/providers/hudl/).
 
